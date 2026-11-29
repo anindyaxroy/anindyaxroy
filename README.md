@@ -35,7 +35,7 @@ A reinforcement-learning agent that learns from process-mining findings on real 
 | Project | What it does |
 | --- | --- |
 | [CVE Severity Prediction](https://github.com/anindyaxroy/CVE_Severity_Prediction_Classification) | Predicts the severity of a CVE at the moment of disclosure |
-| [Language Technology Assignment](https://github.com/anindyaxroy/LT_Assingment_Group7) | NLP group project from the MBA programme |
+| [Invoice Exception Agent](https://github.com/anindyaxroy/invoice-exception-agent) | Invoices that fail three-way match pile up in an exception queue, and someone has to decide whether to pay, park or bounce each one |
 
 ## What I work with
 
