@@ -13,7 +13,7 @@
 
 ---
 
-I design and deliver enterprise automation and AI systems, with 15+ years across enterprise architecture, RPA, intelligent process automation and, more recently, generative and agentic AI. I'm a Principal Consultant at Infosys, where I co-founded an Intelligent Process Automation Centre of Excellence, and I'm completing an Executive MBA in AI & Analytics at the University of Amsterdam.
+I design and deliver enterprise automation and AI systems, with 15+ years across enterprise architecture, RPA, intelligent process automation and, more recently, generative and agentic AI. I'm a Principal Consultant at Infosys, where I co-chair an Intelligent Process Automation Centre of Excellence Team, and I'm an Executive MBA in AI & Analytics at the University of Amsterdam.
 
 My current focus is a simple question: **can an autonomous agent be trusted to improve a business process?** My answer so far is yes, if every recommendation is computed from real data, traceable to evidence, and approved by a human.
 
