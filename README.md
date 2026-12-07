@@ -13,11 +13,28 @@
 
 ---
 
-I design and deliver enterprise automation and AI systems, with 15+ years across enterprise architecture, RPA, intelligent process automation and, more recently, generative and agentic AI. I'm a Principal Consultant at Infosys, where I co-chair an Intelligent Process Automation Centre of Excellence Team, and I'm an Executive MBA in AI & Analytics at the University of Amsterdam.
+I design and deliver enterprise automation and AI systems, with 15+ years across enterprise architecture, RPA, intelligent process automation and, more recently, generative and agentic AI. I'm a Principal Consultant at Infosys, where I co-chair an Intelligent Process Automation Centre of Excellence Team, and I completed an Executive MBA in AI & Analytics at the University of Amsterdam.
 
-My current focus is a simple question: **can an autonomous agent be trusted to improve a business process?** My answer so far is yes, if every recommendation is computed from real data, traceable to evidence, and approved by a human.
+My current focus is a simple question: **can an AI system be trusted with a business decision?** My answer so far is yes, if every output is computed from real data, traceable to evidence, and checked by code or approved by a human before anyone relies on it.
 
-## Featured project
+## Featured projects
+
+### [deal-copilot](https://github.com/anindyaxroy/deal-copilot)
+
+Turns customer discovery notes into an evidence-checked MEDDPICC scorecard, and turns a company name into a sourced research brief. Runs on Claude by default, with Mistral as a selectable alternative.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/anindyaxroy/deal-copilot/main/docs/screenshot-research.png" alt="deal-copilot research brief with trace and grade" width="720">
+</p>
+
+- The model extracts, code decides: scores, risk bands, stage gates and ROI maths are plain Python
+- A "confirmed" element needs a verbatim quote from the notes, otherwise it drops to "partial"
+- Research briefs cite every claim to a numbered source. Unknown source ids are removed and unsourced claims are labelled hypotheses
+- Each brief shows how it was made, step by step, and grades itself with seven fixed checks
+- Five-stage deal process whose gates read the scorecard, plus a value case with conservative, base and upside scenarios
+- 40 offline tests, FastAPI web app, command line, demo mode that needs no API key
+
+[Quick start](https://github.com/anindyaxroy/deal-copilot#quick-start) &nbsp;·&nbsp; [How the research brief is made](https://github.com/anindyaxroy/deal-copilot#how-the-research-brief-is-made) &nbsp;·&nbsp; [Known limits](https://github.com/anindyaxroy/deal-copilot#testing-and-known-limits)
 
 ### [BPMN Agentic Orchestration Validation Platform](https://github.com/anindyaxroy/AgenticOrchestrationValidationPlatform)
 
@@ -40,10 +57,11 @@ A reinforcement-learning agent that learns from process-mining findings on real 
 ## What I work with
 
 **Process and automation:** BPMN, process mining, RPA, intelligent process automation
-**AI:** reinforcement learning, LLM agents, retrieval-grounded reasoning, human-in-the-loop design
-**Engineering:** Python, Jupyter, Docker, GitHub Actions
+**AI:** LLM agents (Claude and Mistral APIs), tool use and web search, retrieval-grounded reasoning, reinforcement learning, human-in-the-loop design
+**Deal and value work:** MEDDPICC qualification, ROI and value cases, proof-of-value design
+**Engineering:** Python, FastAPI, pydantic, pytest, Jupyter, Docker, GitHub Actions
 **Architecture:** enterprise and solution architecture, delivery leadership
 
 ## Let's talk
 
-I'm interested in conversations about agentic AI in regulated environments, process mining, and what it takes to move agent prototypes into production. If you try the platform and something breaks, please [open an issue](https://github.com/anindyaxroy/AgenticOrchestrationValidationPlatform/issues). It helps more than a star.
+I'm interested in conversations about agentic AI in regulated environments, process mining, and what it takes to move agent prototypes into production. If you try [deal-copilot](https://github.com/anindyaxroy/deal-copilot/issues) or the [orchestration platform](https://github.com/anindyaxroy/AgenticOrchestrationValidationPlatform/issues) and something breaks, please open an issue. It helps more than a star.
