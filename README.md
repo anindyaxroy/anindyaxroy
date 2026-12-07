@@ -7,8 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://YOUR-DEMO-URL">Live demo</a> &nbsp;·&nbsp;
-  <a href="mailto:YOUR-EMAIL">Email</a>
+  <a href="mailto:anindya.x.roy@outlook.com">Email</a>
 </p>
 
 ---
