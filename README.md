@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/anindya-roy-02969244">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:anindya.x.roy@outlook.com">Email</a>
 </p>
 
